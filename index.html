@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Clock & Stopwatch</title>
+    <link rel="stylesheet" href="styile.css" />
+  </head>
+  <body>
+    <h1 class="time">
+      <span id="hours">00</span>: <span id="menuts">00</span>:
+      <span id="seconds">00</span>
+    </h1>
+    <h1 class="times">
+      <div id="times">00:00:00</div>
+      <div class="buttons">
+        <button class="btn1" id="btn1" onclick="start()">Start</button>
+        <button class="btn2" id="btn2" onclick="stop()">Stop</button>
+        <button class="btn3" id="btn3" onclick="reset()">Reset</button>
+      </div>
+    </h1>
+
+    <script src="app.js"></script>
+  </body>
+</html>
